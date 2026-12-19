@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>TECHZON — магазин компьютерной техники</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0c10">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="TECHZON — магазин компьютерной техники">
+<meta property="og:description" content="Видеокарты, процессоры, готовые ПК и мониторы с гарантией и доставкой.">
+<meta property="og:type" content="website">
+<meta name="description" content="TECHZON — видеокарты, процессоры, ПК и мониторы с гарантией и доставкой.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top"><i></i>TECHZON</a>
+<nav><a href="#catalog">Каталог</a><a href="#about">О магазине</a></nav>
+<div class="hsearch"><input id="hq" type="search" placeholder="Поиск: RTX, Ryzen, 4K…" aria-label="Поиск по товарам"></div>
+<button class="cartbtn" id="open" aria-label="Открыть корзину"><span>Корзина</span><b id="cnt">0</b></button>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1>Железо без <span>компромиссов</span></h1>
+<p>Видеокарты, процессоры, готовые ПК и мониторы с гарантией до 3 лет. Собираем, тестируем и доставляем по всей России.</p>
+<div class="btns"><a class="btn p" href="#catalog">Смотреть каталог</a><a class="btn s" href="#about">Почему TECHZON</a></div>
+</div>
+<div class="hart" id="heroart"></div>
+</div></div>
+
+<div class="wrap perks">
+<div class="perk"><b>Гарантия до 3 лет</b>Обмен в первые 14 дней</div>
+<div class="perk"><b>Бесплатная доставка</b>При заказе от 50 000 ₽</div>
+<div class="perk"><b>Рассрочка 0%</b>До 12 месяцев</div>
+<div class="perk"><b>Тест перед отправкой</b>Каждый ПК — 24 часа</div>
+</div>
+
+<section id="catalog"><div class="wrap">
+<h2>Каталог</h2>
+<div class="cats" id="cats"></div>
+<div class="f">
+<div class="w"><label for="q">Поиск</label><input id="q" type="search" placeholder="Название или характеристика"></div>
+<div><label for="brand">Бренд</label><select id="brand"></select></div>
+<div><label for="sort">Сортировка</label><select id="sort"><option value="pop">Популярные</option><option value="asc">Сначала дешёвые</option><option value="desc">Сначала дорогие</option><option value="name">По названию</option></select></div>
+<div class="w"><label for="max">Цена до: <span id="maxv"></span></label><input id="max" type="range" step="1000"></div>
+</div>
+<p class="cnt" id="found"></p>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2>Почему выбирают нас</h2>
+<div class="about">
+<div class="box"><h3>Только оригинальная техника</h3><p>Работаем напрямую с дистрибьюторами. В каждой коробке — официальная гарантия производителя.</p></div>
+<div class="box"><h3>Сборка под задачу</h3><p>Подберём конфигурацию для игр, монтажа или работы с нейросетями и соберём с аккуратной прокладкой кабелей.</p></div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 TECHZON. Все права защищены.</span><span>Пн–Вс, 10:00–21:00 · hello@techzon.example</span></div></footer>
+
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="Корзина" aria-hidden="true">
+<div class="dh"><h3>Корзина</h3><button class="x" id="close" aria-label="Закрыть корзину">×</button></div>
+<div class="items" id="items"></div>
+<div class="df" id="df"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
